@@ -1,0 +1,7 @@
+project guideline.txt
+youtube summary.txt
+inventory.db
+logs/
+*.log
+data/data/*.csv
+data/data/.ipynb_checkpoints/
